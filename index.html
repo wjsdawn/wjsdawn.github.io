@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#14100e">
+  <meta name="description" content="《显影》：给雨欣的一卷照片。四章、十一张拍立得，把和你的每一天，慢慢显影成我们的 2027。">
+  <title>显影 · 给雨欣的一卷照片</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314100e'/%3E%3Crect x='13' y='15' width='38' height='38' rx='3' fill='%23fbf3e4'/%3E%3Crect x='18' y='20' width='28' height='23' fill='%23e7a473'/%3E%3Ccircle cx='32' cy='48' r='2.5' fill='%235f4638'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="grain"></span>
+  </div>
+
+  <div id="app">
+    <header class="topbar">
+      <button id="brandBtn" class="brand" type="button" aria-label="回到《显影》封面">
+        <span class="brand-name">显影</span>
+        <span class="brand-en">XIANYING</span>
+      </button>
+      <nav id="progress" class="progress" aria-label="本章进度"></nav>
+      <span id="topMeta" class="top-meta" aria-hidden="true"></span>
+      <button id="bgmBtn" class="bgm-btn" type="button" aria-pressed="true" aria-label="背景音乐开关">
+        <span class="bgm-icon" aria-hidden="true">♪</span>
+        <span id="bgmLabel">音乐 开</span>
+      </button>
+    </header>
+    <main id="stage" class="stage" tabindex="-1"></main>
+  </div>
+
+  <div id="flash" class="flash" aria-hidden="true"></div>
+  <div id="live" class="sr-only" aria-live="polite"></div>
+
+  <noscript>
+    <p class="noscript">这卷胶片需要浏览器的 JavaScript 才能慢慢显影，请启用后再打开。</p>
+  </noscript>
+  <audio id="bgm" src="My Heart Will Go On.mp3" preload="metadata" loop></audio>
+  <script src="wall-images.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
